@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Colégio Paganoto - Contato</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="topo">
+        <div class="logo-area">
+            <img src="img/logo.png" alt="Logo do Colégio">
+            <span>Colégio Paganoto</span>
+        </div>
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="contato.html" class="ativo">Contato</a>
+            <a href="professores.html">Professores</a>
+            <a href="calendario.html">Calendário</a>
+        </nav>
+    </header>
+
+    <main class="main">
+        <section class="main-texto">
+            <h1>Fale Conosco</h1>
+            <div class="linha"></div>
+            <p>
+                Estamos prontos para atender a comunidade escolar, pais, alunos e responsáveis. Tire suas dúvidas sobre o processo de matrículas, transferências, horários das turmas ou solicitação de documentações oficiais diretamente com a nossa secretaria.
+            </p>
+            <a class="botao" target="_blank" href="https://waze.com">Abrir no Mapa</a>
+        </section>
+
+        <section class="main-imagem">
+            <div class="apresentacao canais-atendimento">
+                <h2>Canais Oficiais</h2>
+                <p><strong>📞 Telefone:</strong> (45) 3524-4371</p>
+                <p><strong>✉️ E-mail:</strong> fozmarianopaganoto@seed.pr.gov.br</p>
+                <p><strong>📍 Endereço:</strong> Rua Gaspar, 447 - Jardim Petrópolis</p>
+                <p>CEP: 85.868-250 | Foz do Iguaçu - PR</p>
+                <hr class="divisor-contato">
+                <p class="horario-funcionamento"><strong>⏰ Horário de Funcionamento:</strong><br>Segunda a Quinta: 07:30 às 23:50<br>Sexta-feira: 07:30 às 23:00</p>
+            </div>
+        </section>
+
+        <section class="conteudo">
+            <div class="formulario-container"> 
+                <h2>Envie uma Mensagem</h2>
+                <p class="subtitulo-form">Preencha o formulário abaixo e entraremos em contato o mais breve possível.</p>
+                
+                <form action="#" method="POST" class="form-contato">
+                    <div class="grupo-campo">
+                        <label for="nome">Nome Completo:</label>
+                        <input type="text" id="nome" name="nome" placeholder="Digite seu nome completo" required>
+                    </div>
+
+                    <div class="grupo-campo-duplo">
+                        <div class="grupo-campo">
+                            <label for="email">Seu E-mail:</label>
+                            <input type="email" id="email" name="email" placeholder="exemplo@email.com" required>
+                        </div>
+                        <div class="grupo-campo">
+                            <label for="telefone">Telefone / WhatsApp:</label>
+                            <input type="tel" id="telefone" name="telefone" placeholder="(45) 99999-9999" required>
+                        </div>
+                    </div>
+
+                    <div class="grupo-campo">
+                        <label for="assunto">Assunto:</label>
+                        <select id="assunto" name="assunto" required>
+                            <option value="" disabled selected>Selecione uma opção...</option>
+                            <option value="matricula">Matrículas e Transferências</option>
+                            <option value="documentos">Secretaria / Documentações</option>
+                            <option value="cursos">Cursos Técnicos</option>
+                            <option value="outro">Outros Assuntos</option>
+                        </select>
+                    </div>
+
+                    <div class="grupo-campo">
+                        <label for="mensagem">Mensagem:</label>
+                        <textarea id="mensagem" name="mensagem" rows="5" placeholder="Escreva sua dúvida aqui..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="botao botao-enviar">Enviar Mensagem</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <p>&copy; 2026 Colégio Estadual Professor Mariano Camilo Paganoto. Todos os direitos reservados.</p>
+        <p>Jardim Petrópolis - Foz do Iguaçu, PR</p>
+    </footer>
+
+</body>
+</html>

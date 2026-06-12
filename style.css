@@ -1,0 +1,474 @@
+/* ==========================================================================
+   Configurações Gerais e Paleta de Cores
+   ========================================================================== */
+   * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f0f7f4; /* Fundo verde-claro bem suave */
+    color: #123438; /* Azul-escuro/Verde-petróleo para os textos */
+    line-height: 1.6;
+    padding-top: 95px; /* Espaçamento para o conteúdo não sumir atrás do menu fixo */
+}
+
+/* ==========================================================================
+   Menu Superior (Fixo no Topo)
+   ========================================================================== */
+.topo {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    background-color: #e2efea;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+/* Estilização e transição da imagem do logo original */
+.logo-area img {
+    height: 55px;
+    width: auto;
+    transition: transform 0.3s ease;
+}
+
+.logo-area img:hover {
+    transform: scale(1.05); 
+}
+
+.logo-area span {
+    font-weight: bold;
+    font-size: 1.2rem;
+    color: #123438;
+}
+
+/* Links de Navegação com Efeito Hover */
+nav {
+    display: flex;
+    gap: 10px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #123438;
+    font-weight: 500;
+    padding: 8px 16px;
+    border-radius: 20px;
+    transition: all 0.3s ease;
+}
+
+nav a:hover, nav a.ativo {
+    background-color: #f7a072; /* Tom coral/pêssego */
+    color: #ffffff;
+    transform: translateY(-2px);
+}
+
+/* ==========================================================================
+   Seção Principal (Main) e Conteúdo
+   ========================================================================== */
+.main {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+.main-texto {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.main-texto h1 {
+    font-size: 2.5rem;
+    color: #123438;
+    margin-bottom: 15px;
+}
+
+.linha {
+    width: 60px;
+    height: 4px;
+    background-color: #f7a072;
+    margin-bottom: 20px;
+    border-radius: 2px;
+}
+
+.main-texto p {
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+    color: #4a6b6c;
+}
+
+/* Botão de Contato */
+.botao {
+    display: inline-block;
+    align-self: flex-start;
+    text-decoration: none;
+    background-color: transparent;
+    color: #123438;
+    border: 2px solid #123438;
+    padding: 12px 30px;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.botao:hover {
+    background-color: #123438;
+    color: #ffffff;
+    box-shadow: 0 5px 15px rgba(18, 52, 56, 0.3);
+}
+
+/* Card de Apresentação Abstrato (Substitui imagem) */
+.main-imagem .apresentacao {
+    background-color: #ffffff;
+    padding: 35px 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+    text-align: center;
+    border: 1px solid #e2efea;
+}
+
+.placeholder-geometrico {
+    height: 180px;
+    background: linear-gradient(135deg, #e2efea 0%, #cbdcd5 100%);
+    border-radius: 10px;
+    margin-bottom: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 4rem;
+    color: #123438;
+}
+
+.main-imagem h2 {
+    margin-bottom: 10px;
+    color: #123438;
+}
+
+/* Seção Sobre o Colégio */
+.conteudo {
+    grid-column: span 2;
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 15px;
+    margin-top: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+}
+
+.conteudo .texto h2 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+    color: #123438;
+}
+
+/* Caixa de destaque textual */
+.bloco-destaque {
+    background-color: #f0f7f4;
+    border-left: 5px solid #f7a072;
+    padding: 20px 30px;
+    border-radius: 0 10px 10px 0;
+    margin-top: 30px;
+    position: relative;
+}
+
+.bloco-destaque .aspas {
+    font-size: 4rem;
+    color: rgba(247, 160, 114, 0.3);
+    position: absolute;
+    top: -10px;
+    left: 10px;
+    font-family: Georgia, serif;
+    line-height: 1;
+}
+
+.bloco-destaque p {
+    font-style: italic;
+    color: #123438;
+    font-size: 1.1rem;
+    position: relative;
+    z-index: 1;
+}
+
+/* ==========================================================================
+   Seção: Diferenciais e Grid de Cards
+   ========================================================================== */
+.diferenciais {
+    grid-column: span 2;
+    margin-top: 40px;
+    text-align: center;
+}
+
+.diferenciais h2 {
+    font-size: 2rem;
+    color: #123438;
+    margin-bottom: 30px;
+}
+
+.cards-diferenciais {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background-color: #ffffff;
+    padding: 30px 20px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-top: 4px solid #f7a072;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(18, 52, 56, 0.1);
+}
+
+.card-icone {
+    font-size: 2.2rem;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    font-size: 1.3rem;
+    color: #123438;
+    margin-bottom: 12px;
+}
+
+.card p {
+    font-size: 0.95rem;
+    color: #4a6b6c;
+}
+
+/* ==========================================================================
+   Página de Professores (Avatares em CSS)
+   ========================================================================== */
+.card-professor {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.avatar-css {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2.2rem;
+    margin-bottom: 15px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.05);
+}
+
+.avatar-linguagens { background-color: #e2efea; }
+.avatar-exatas { background-color: #ffebd9; }
+.avatar-tecnico { background-color: #e3edf7; }
+
+/* ==========================================================================
+   Página de Contato (Formulário e Informações)
+   ========================================================================== */
+.canais-atendimento p {
+    margin-bottom: 15px;
+    font-size: 1.05rem;
+    text-align: left;
+}
+
+.divisor-contato {
+    border: 0;
+    height: 1px;
+    background-color: #e2efea;
+    margin: 20px 0;
+}
+
+.horario-funcionamento {
+    font-size: 0.95rem !important;
+    color: #4a6b6c;
+}
+
+.formulario-container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.subtitulo-form {
+    color: #4a6b6c;
+    margin-bottom: 30px;
+}
+
+.form-contato {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.grupo-campo {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    text-align: left;
+}
+
+.grupo-campo label {
+    font-weight: 600;
+    color: #123438;
+}
+
+.grupo-campo input, 
+.grupo-campo select, 
+.grupo-campo textarea {
+    width: 100%;
+    padding: 12px 18px;
+    border: 2px solid #e2efea;
+    border-radius: 8px;
+    background-color: #f0f7f4;
+    color: #123438;
+    font-size: 1rem;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+.grupo-campo input:focus, 
+.grupo-campo select:focus, 
+.grupo-campo textarea:focus {
+    border-color: #f7a072;
+    background-color: #ffffff;
+    box-shadow: 0 4px 12px rgba(247, 160, 114, 0.1);
+}
+
+.grupo-campo-duplo {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.botao-enviar {
+    background-color: #123438;
+    color: #ffffff;
+    cursor: pointer;
+    align-self: flex-start;
+}
+
+.botao-enviar:hover {
+    background-color: #f7a072;
+    border-color: #f7a072;
+}
+
+/* ==========================================================================
+   Página de Calendário (Timeline / Linha do Tempo)
+   ========================================================================== */
+.timeline-container {
+    max-width: 900px;
+    margin: 20px auto 0 auto;
+    position: relative;
+    padding-left: 30px;
+    border-left: 3px solid #e2efea;
+    text-align: left;
+}
+
+.timeline-item {
+    position: relative;
+    margin-bottom: 40px;
+}
+
+.timeline-item:last-child {
+    margin-bottom: 0;
+}
+
+.timeline-item::before {
+    content: '';
+    position: absolute;
+    left: -38px;
+    top: 6px;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background-color: #f7a072;
+    border: 3px solid #f0f7f4;
+    box-shadow: 0 0 0 3px #e2efea;
+}
+
+.timeline-data {
+    display: inline-block;
+    background-color: #123438;
+    color: #ffffff;
+    font-size: 0.85rem;
+    font-weight: bold;
+    padding: 4px 12px;
+    border-radius: 12px;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+.timeline-conteudo {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.02);
+    border-left: 4px solid #123438;
+}
+
+.timeline-conteudo h3 {
+    font-size: 1.2rem;
+    color: #123438;
+    margin-bottom: 6px;
+}
+
+/* ==========================================================================
+   Rodapé Geral
+   ========================================================================== */
+.rodape {
+    background-color: #123438;
+    color: #e2efea;
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 60px;
+    font-size: 0.9rem;
+}
+
+/* ==========================================================================
+   Responsividade (Mobile)
+   ========================================================================== */
+@media (max-width: 768px) {
+    .topo {
+        padding: 15px 20px;
+        flex-direction: column;
+        gap: 15px;
+    }
+    body {
+        padding-top: 150px;
+    }
+    .main {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+    .conteudo, .diferenciais {
+        grid-column: span 1;
+    }
+    .cards-diferenciais {
+        grid-template-columns: 1fr;
+    }
+    .grupo-campo-duplo {
+        grid-template-columns: 1fr;
+    }.timeline-container 
+    {padding-left: 20px;
+    }.timeline-item::before {
+        left: -27px;
+    }
+}
